@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CyberShield Dashboard</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial,Helvetica,sans-serif;
+}
+
+body{
+    background:#0d1117;
+    color:white;
+}
+
+header{
+    background:#161b22;
+    padding:20px;
+    text-align:center;
+    color:#00ff99;
+    font-size:28px;
+    font-weight:bold;
+    border-bottom:2px solid #00ff99;
+}
+
+.container{
+    display:flex;
+}
+
+.sidebar{
+    width:220px;
+    background:#161b22;
+    min-height:100vh;
+    padding:20px;
+}
+
+.sidebar h2{
+    color:#00ff99;
+    margin-bottom:20px;
+}
+
+.sidebar ul{
+    list-style:none;
+}
+
+.sidebar ul li{
+    padding:12px;
+    margin:10px 0;
+    background:#21262d;
+    border-radius:8px;
+    cursor:pointer;
+}
+
+.sidebar ul li:hover{
+    background:#00ff99;
+    color:black;
+}
+
+.main{
+    flex:1;
+    padding:30px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#161b22;
+    padding:25px;
+    border-radius:10px;
+    text-align:center;
+    border-left:5px solid #00ff99;
+}
+
+.card h3{
+    margin-bottom:15px;
+}
+
+.card p{
+    font-size:30px;
+    color:#00ff99;
+}
+
+table{
+    width:100%;
+    margin-top:30px;
+    border-collapse:collapse;
+}
+
+table th{
+    background:#00ff99;
+    color:black;
+    padding:15px;
+}
+
+table td{
+    padding:15px;
+    text-align:center;
+    border-bottom:1px solid #333;
+}
+
+.safe{
+    color:lime;
+}
+
+.warning{
+    color:orange;
+}
+
+.danger{
+    color:red;
+}
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    color:gray;
+}
+</style>
+
+</head>
+<body>
+
+<header>
+CyberShield - Cyber Security Dashboard
+</header>
+
+<div class="container">
+
+<div class="sidebar">
+<h2>Menu</h2>
+
+<ul>
+<li>Dashboard</li>
+<li>Threats</li>
+<li>Firewall</li>
+<li>Scanner</li>
+<li>Reports</li>
+<li>Settings</li>
+</ul>
+
+</div>
+
+<div class="main">
+
+<div class="cards">
+
+<div class="card">
+<h3>Total Threats</h3>
+<p>152</p>
+</div>
+
+<div class="card">
+<h3>Blocked Attacks</h3>
+<p>145</p>
+</div>
+
+<div class="card">
+<h3>Active Devices</h3>
+<p>58</p>
+</div>
+
+<div class="card">
+<h3>Security Score</h3>
+<p>94%</p>
+</div>
+
+</div>
+
+<h2 style="margin-top:40px;color:#00ff99;">Recent Threats</h2>
+
+<table>
+
+<tr>
+<th>Time</th>
+<th>Attack</th>
+<th>IP Address</th>
+<th>Status</th>
+</tr>
+
+<tr>
+<td>10:15 AM</td>
+<td>SQL Injection</td>
+<td>192.168.10.5</td>
+<td class="danger">Blocked</td>
+</tr>
+
+<tr>
+<td>10:45 AM</td>
+<td>Brute Force</td>
+<td>10.0.0.24</td>
+<td class="warning">Active</td>
+</tr>
+
+<tr>
+<td>11:20 AM</td>
+<td>XSS Attack</td>
+<td>172.16.5.10</td>
+<td class="safe">Resolved</td>
+</tr>
+
+<tr>
+<td>12:00 PM</td>
+<td>Malware</td>
+<td>185.10.12.20</td>
+<td class="danger">Blocked</td>
+</tr>
+
+</table>
+
+<div class="footer">
+<p>CyberShield Dashboard © 2026</p>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
